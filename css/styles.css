@@ -273,8 +273,16 @@ button {
 }
 
 /* Hamburger */
-.hamburger {
+/* .hamburger {
   display: none;
+  flex-direction: column;
+  gap: 5px;
+  width: 28px;
+  cursor: pointer;
+  z-index: 1100;
+} */
+ .hamburger {
+  display: flex;   /* change from none → flex */
   flex-direction: column;
   gap: 5px;
   width: 28px;
